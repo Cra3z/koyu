@@ -1,0 +1,6 @@
+pybind11 provides CMake integration:
+
+  set(PYBIND11_FINDPYTHON ON)
+  find_package(Python3 3.11 REQUIRED COMPONENTS Interpreter Development.Module)
+  find_package(pybind11 CONFIG REQUIRED)
+  pybind11_add_module(MyModule src.cpp)

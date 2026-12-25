@@ -1,0 +1,14 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "koyu",
+  "version-semver": "0.1.0",
+  "description": "Modern C++23 Windows UI Automation and GUI control library for Computer Use agents",
+  "license": "Apache-2.0",
+  "dependencies": [
+    "beman-execution",
+    "wil",
+    "nlohmann-json",
+    "pybind11",
+    "catch2"
+  ]
+}

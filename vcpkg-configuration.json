@@ -1,0 +1,20 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg-configuration.schema.json",
+  "default-registry": {
+    "kind": "builtin",
+    "baseline": "afa249f12f52ed8a3b919f195495ba8b330288d1"
+  },
+  "overlay-ports": [
+    "./vcpkg/overlay-ports"
+  ],
+  "registries": [
+    {
+      "kind": "git",
+      "repository": "https://github.com/bemanproject/vcpkg-registry.git",
+      "baseline": "7e6e71f141cdb6fe30254003ef277f0680857793",
+      "packages": [
+        "beman-*"
+      ]
+    }
+  ]
+}

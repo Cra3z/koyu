@@ -1,0 +1,33 @@
+[build-system]
+requires = ["scikit-build-core>=0.10"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "koyu"
+version = "0.1.0"
+description = "Modern C++23 Windows UI Automation and GUI control library for Computer Use agents"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.11"
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: C++",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Testing",
+    "Topic :: Desktop Environment",
+]
+
+[tool.scikit-build]
+cmake.version = ">=3.26"
+cmake.args = ["-DKOYU_BUILD_TESTS=OFF", "-DKOYU_BUILD_PYTHON=ON"]
+wheel.packages = ["python/koyu"]
+build-dir = "build/skbuild"
+
+[tool.pytest.ini_options]
+testpaths = ["tests/python"]
